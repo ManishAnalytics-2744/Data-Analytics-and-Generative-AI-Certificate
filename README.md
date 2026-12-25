@@ -3,7 +3,6 @@
 ## About Me
 
 I am Data Analyst with a professional certification in Data Analytics and Generative AI from the Electronics & ICT Academy, IIT Guwahati.
-
 I am passionate about transforming raw data into meaningful business insights using analytical tools, dashboards, and data visualization techniques.
 
 ## Professional Certification
@@ -15,7 +14,9 @@ I am passionate about transforming raw data into meaningful business insights us
 - **Duration:** November 2025 – June 2026
 - **Status:** Successfully Completed
 
-[View Certificate](certificate/data_analytics_generative_ai_certificate.pdf)
+## Certificate
+
+The certificate PDF and PNG is available in this repository. Please open the uploaded PDF or PNG file to view the certification.
 
 ## Technical Skills
 
